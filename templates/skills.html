@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap page">
+  <header class="page-head">
+    <p class="eyebrow">Skills</p>
+    <h1>What I work with</h1>
+    <p class="sub">The tools and languages I use most, from silicon to software.</p>
+  </header>
+  <div class="grid">
+    {% for g in groups %}
+    <article class="card">
+      <h3>{{ g.group }}</h3>
+      {% for name, level in g['items'] %}
+      <div class="skill">
+        <div class="skill-top"><span>{{ name }}</span><span>{{ level }}%</span></div>
+        <div class="bar"><i style="width: {{ level }}%"></i></div>
+      </div>
+      {% endfor %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

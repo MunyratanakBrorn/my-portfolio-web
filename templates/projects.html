@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap page">
+  <header class="page-head">
+    <p class="eyebrow">Projects</p>
+    <h1>What I've been building</h1>
+    <p class="sub">Firmware, hardware and tools. Each project links to its write-up or source.</p>
+  </header>
+  <div class="grid">
+    {% for p in items %}
+    <article class="card">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.desc }}</p>
+      <div class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</div>
+      <a class="more" href="{{ p.url }}">View project &rarr;</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

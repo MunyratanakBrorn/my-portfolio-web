@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="eyebrow">{{ site.tagline }}</p>
+    <h1>{{ site.headline }}</h1>
+    <p class="lead">{{ site.intro }}</p>
+    <div class="actions">
+      <a class="btn primary" href="/projects">View projects</a>
+      <a class="btn ghost" href="{{ site.shop_url }}" target="_blank" rel="noopener">Visit my shop &nearr;</a>
+    </div>
+  </div>
+
+  <div class="terminal" role="img" aria-label="Terminal introducing {{ site.name }}">
+    <div class="term-bar">
+      <i></i><i></i><i></i>
+      <span>~/{{ site.name }}</span>
+    </div>
+    <div class="term-body" id="term-body" data-lines='{{ terminal|tojson }}'></div>
+  </div>
+</section>
+
+<section class="wrap stats">
+  {% for value, label in stats %}
+  <div class="stat">
+    <strong>{{ value }}</strong>
+    <span>{{ label }}</span>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="wrap block">
+  <div class="block-head">
+    <div>
+      <p class="eyebrow">Featured</p>
+      <h2>Recent projects</h2>
+    </div>
+    <a class="more" href="/projects">All projects &rarr;</a>
+  </div>
+  <div class="grid">
+    {% for p in projects %}
+    <article class="card">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.desc }}</p>
+      <div class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="block-head">
+    <div>
+      <p class="eyebrow">From the shop</p>
+      <h2>Things I make and sell</h2>
+    </div>
+    <a class="more" href="/shop">Shop page &rarr;</a>
+  </div>
+  <div class="grid">
+    {% for p in products %}
+    <article class="card">
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.desc }}</p>
+      <div class="row">
+        <span class="price">{{ p.price }}</span>
+        <a class="btn sm ghost" href="{{ p.url }}" target="_blank" rel="noopener">View &nearr;</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', path='terminal.js') }}"></script>
+{% endblock %}

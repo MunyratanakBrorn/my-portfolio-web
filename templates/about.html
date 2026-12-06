@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap page">
+  <header class="page-head">
+    <p class="eyebrow">About</p>
+    <h1>About me</h1>
+  </header>
+  <div class="about">
+    <div class="about-text">
+      {% for para in about.paragraphs %}<p>{{ para }}</p>{% endfor %}
+      <div class="actions">
+        <a class="btn primary" href="mailto:{{ site.email }}">Get in touch</a>
+        <a class="btn ghost" href="/projects">See my work</a>
+      </div>
+    </div>
+    <aside class="card facts-card">
+      <h3>Quick facts</h3>
+      <dl class="facts">
+        {% for k, v in about.facts %}
+        <dt>{{ k }}</dt><dd>{{ v }}</dd>
+        {% endfor %}
+      </dl>
+    </aside>
+  </div>
+</section>
+{% endblock %}

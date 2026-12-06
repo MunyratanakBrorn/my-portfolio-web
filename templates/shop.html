@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="wrap page">
+  <header class="page-head">
+    <p class="eyebrow">Shop</p>
+    <h1>Things I make and sell</h1>
+    <p class="sub">A small selection. The full catalogue, checkout and orders are on my main store.</p>
+    <a class="btn primary" href="{{ site.shop_url }}" target="_blank" rel="noopener">Visit the full store &nearr;</a>
+  </header>
+  <div class="grid">
+    {% for p in items %}
+    <article class="card">
+      <h3>{{ p.name }}</h3>
+      <p>{{ p.desc }}</p>
+      <div class="row">
+        <span class="price">{{ p.price }}</span>
+        <a class="btn sm ghost" href="{{ p.url }}" target="_blank" rel="noopener">View &nearr;</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
