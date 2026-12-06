@@ -7,8 +7,8 @@ SHOP_URL = "https://t.me/raatanakk"
 SITE = {
     "name": "Munyratanak BRORN",
     "tagline": "Electronic and IoT Engineer",
-    "headline": "I bridge the gap between hardware, firmware, and end-user applications, transforming ideas and real-world problems into practical, innovative solutions.",
-    "intro": "From Kampot ased in Phnom Penh. I hold a Bachelor of Technology in Electronics Engineering and bring over 4 years of hands-on experience in electronics, IoT, and hardware development. I'm passionate about building solutions that connect the physical and digital worlds, from circuit design and firmware to communication protocols, backend integration, and user-facing applications..",
+    "headline": "Transforming ideas and real-world problems into practical, innovative solutions.",
+    "intro": "From Kampot ased in Phnom Penh. I hold a Bachelor of Technology in Electronics Engineering and bring over 4 years of hands-on experience in electronics, IoT, and hardware development. I'm passionate about building solutions that connect the physical and digital worlds, from circuit design and firmware to communication protocols, backend integration, and user-facing applications.",
     "location": "Phnom Penh, Cambodia",
     "email": "munyratanakbrorn@gmail.com",
     "shop_url": SHOP_URL,
@@ -26,14 +26,14 @@ SITE = {
 TERMINAL = [
     ["whoami", "Munyratanak BRORN // Electronic & IoT Engineer"],
     ["cat location.txt", "Phnom Penh, Cambodia"],
-    ["ls projects/", "smart-electrical-energy-management-system water-quality-detection-system water-level-monitoring-system"],
-    ["echo $STATUS", "open for collaboration"],
+    ["ls projects/", "smart-electrical-energy-management-system water-quality-detection-system water-level-monitoring-system iBus-communication-remote control FPV drone-FC/ESC/telemetry"],
+    ["echo $STATUS", "open for freelance and discussion"],
 ]
 
 # Placeholder numbers, replace with your real ones.
 STATS = [
     ("100+", "Projects built"),
-    ("4 yrs", "In electronics & IoT"),
+    ("4+ yrs", "In electronics & IoT"),
     ("10+", "Solutions delivered"),
 ]
 
