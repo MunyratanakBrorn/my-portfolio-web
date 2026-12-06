@@ -15,7 +15,7 @@ SITE = {
     "socials": [
         {"name": "YouTube", "url": "https://youtube.com/", "icon": "youtube"},
         {"name": "Telegram", "url": "https://t.me/", "icon": "telegram"},
-        {"name": "GitHub", "url": "https://github.com/", "icon": "github"},
+        {"name": "GitHub", "url": "https://github.com/MunyratanakBrorn", "icon": "github"},
         {"name": "X", "url": "https://x.com/", "icon": "x"},
         {"name": "Facebook", "url": "https://facebook.com/", "icon": "facebook"},
     ],
