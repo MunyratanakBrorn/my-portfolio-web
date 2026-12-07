@@ -1,12 +1,12 @@
-# My Hub
+# my-portfolio-web
 
-My personal portfolio web with built with FastAPI and Jinja2.
+My personal portfolio web with the built of FastAPI and Jinja2.
 
 ## Run locally
 From the projectroot
 
 ```bash
-conda env create -f environment.yml python=3.12 -y
+conda env create -f environment.yml -y
 conda activate my-hub-env
 uvicorn main:app --reload
 ```

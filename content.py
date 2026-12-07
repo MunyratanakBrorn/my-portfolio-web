@@ -7,8 +7,8 @@ SHOP_URL = "https://t.me/raatanakk"
 SITE = {
     "name": "Munyratanak BRORN",
     "tagline": "Electronic and IoT Engineer",
-    "headline": "Transforming ideas and real-world problems into practical, innovative solutions.",
-    "intro": "From Kampot ased in Phnom Penh. I hold a Bachelor of Technology in Electronics Engineering and bring over 4 years of hands-on experience in electronics, IoT, and hardware development. I'm passionate about building solutions that connect the physical and digital worlds, from circuit design and firmware to communication protocols, backend integration, and user-facing applications.",
+    "headline": "Transforming ideas and real-world problems into reliable, innovative solutions.",
+    "intro": "Based in Phnom Penh. I hold a Bachelor of Technology in Electronics Engineering and bring over 4 years of hands-on experience in electronics, IoT, and hardware development. I'm passionate about building solutions that connect the physical and digital worlds, from hardware/firmware to communication protocols, backend integration, and user-facing applications.",
     "location": "Phnom Penh, Cambodia",
     "email": "munyratanakbrorn@gmail.com",
     "shop_url": SHOP_URL,
@@ -27,7 +27,7 @@ TERMINAL = [
     ["whoami", "Munyratanak BRORN // Electronic & IoT Engineer"],
     ["cat location.txt", "Phnom Penh, Cambodia"],
     ["ls projects/", "smart-electrical-energy-management-system water-quality-detection-system water-level-monitoring-system iBus-communication-remote control FPV drone-FC/ESC/telemetry"],
-    ["echo $STATUS", "open for freelance and discussion"],
+    ["echo $STATUS", "open for discussion"],
 ]
 
 # Placeholder numbers, replace with your real ones.
@@ -80,20 +80,20 @@ PROJECTS = [
 ]
 
 SKILLS = [
-    {"group": "Firmware/Framework", "items": [("C / C++", 90), ("STM32CubeIDE", 85), ("PlatformIO/Arduino", 90), ("ESP-IDF/microPython", 75)]},
-    {"group": "Hardware", "items": [("Schematic & PCB design", 80), ("Analog circuits", 70), ("Oscilloscope / Logic analyzer", 85)]},
+    {"group": "Firmware/Framework", "items": [("Embedded-C / C++", 90), ("STM32CubeIDE", 85), ("PlatformIO/Arduino", 90), ("ESP-IDF/microPython", 75)]},
+    {"group": "Hardware", "items": [("KiCad EDA", 95), ("Analog/digital/RF circuits", 85), ("Oscilloscope / Logic analyzer", 85)]},
     {"group": "Software", "items": [("Python", 80), ("Linux", 75), ("Git", 80)]},
 ]
 
 ABOUT = {
     "paragraphs": [
-        "An Electronics and IoT Engineer with 4+ years of hands-on experience in digital hardware design for robotics, drones, and IoT using Arduino, ESP32, STM32 and SiLabs MCUs.",
-        "I specialize in MCU-based system development (AVR, ARM, 8051 architectures) and I have strong experience in industrial communication including MODBUS RTU , TCP/IP,  Ethernet, Wi-Fi, GSM and LoRa.",
-        "I am also skilled in Embedded C, C++, micro-pythonand Python, with solid experience in firmware development, and IoT infrastructure/system architectur design.",
+        "An Electronics and IoT Engineer with 4+ years of hands-on experience in analog/digital hardware design for robotics, drones, and IoT with Arduino, ESP32, STM32 and SiLabs MCUs.",
+        "I specialize in MCU-based system development with varoius chip architecture and I have strong experience in industrial communication including MODBUS RTU , TCP/IP,  Ethernet, Wi-Fi, GSM and LoRa.",
+        "I am also skilled in Embedded C, C++, micro-python and Python, with solid experience in firmware development, and IoT infrastructure architect design.",
     ],
     "facts": [
         ("Location", "Phnom Penh, Cambodia"),
-        ("Focus", "IoT, electronics, hardware design"),
+        ("Focus", "IoT, electronics, hardware development"),
         ("Contact", "munyratanakbrorn@gmail.com"),
     ],
 }
